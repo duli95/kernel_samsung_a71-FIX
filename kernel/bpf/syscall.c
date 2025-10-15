@@ -1603,6 +1603,7 @@ bpf_prog_load_check_attach_type(enum bpf_prog_type prog_type,
 		case BPF_CGROUP_UDP6_SENDMSG:
 		case BPF_CGROUP_UDP4_RECVMSG:
 		case BPF_CGROUP_UDP6_RECVMSG:
+<<<<<<< HEAD
 			return 0;
 		default:
 			return -EINVAL;
@@ -1619,6 +1620,8 @@ bpf_prog_load_check_attach_type(enum bpf_prog_type prog_type,
 		switch (expected_attach_type) {
 		case BPF_CGROUP_SETSOCKOPT:
 		case BPF_CGROUP_GETSOCKOPT:
+=======
+>>>>>>> 16
 			return 0;
 		default:
 			return -EINVAL;

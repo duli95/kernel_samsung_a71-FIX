@@ -8060,6 +8060,7 @@ static struct bpf_test tests[] = {
 		.errstr = "variable ctx access var_off=(0x0; 0x4)",
 	},
 	{
+<<<<<<< HEAD
 		"check deducing bounds from const, 1",
 		.insns = {
 			BPF_MOV64_IMM(BPF_REG_0, 1),
@@ -8181,6 +8182,8 @@ static struct bpf_test tests[] = {
 		.errstr = "math between ctx pointer and register with unbounded min value is not allowed",
 	},
 	{
+=======
+>>>>>>> 16
 		"bpf_exit with invalid return code. test1",
 		.insns = {
 			BPF_LDX_MEM(BPF_W, BPF_REG_0, BPF_REG_1, 0),
